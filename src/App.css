@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --White: hsl(0, 100%, 100%);
+    --Purple100: hsl(275, 100%, 97%);
+    --Purple600: hsl(292, 16%, 49%);
+    --Purple950: hsl(292, 42%, 14%);
+}
+
+body {
+    background: var(--Purple100);
+    font-family: Work Sans;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+}
+
+.container-image img {
+    height: 70%;
+    width: 100%;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 30%;
+    background: white;
+    margin: 0 auto;
+    width: 30%;
+    padding: 30px;
+    border-radius: 20px;
+    position: relative;
+    top: -150px;
+}
+
+.box .box-header {
+    display: flex;
+    gap: 20px;
+}
+.box p{
+    color: grey;
+}
+.box .sub-header {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box .flex {
+    display: flex;
+    justify-content: space-between;
+}
