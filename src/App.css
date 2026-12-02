@@ -57,3 +57,12 @@ body {
     display: flex;
     justify-content: space-between;
 }
+@media(max-width:768px){
+    .container-image img{
+        height: 100%;
+    }
+    .box{
+        width: 90%;
+        top: -50px;
+    }
+}
